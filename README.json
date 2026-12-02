@@ -15,11 +15,11 @@
             "id": 11551538,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:50:17Z",
-            "open_issues": 59,
+            "last_commit": "2026-12-02T15:34:26Z",
+            "open_issues": 57,
             "owner": "koajs",
             "repo": "koa",
-            "stars": 35680,
+            "stars": 35683,
             "topics": [
               "koa"
             ]
@@ -38,11 +38,11 @@
             "id": 11551538,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:50:17Z",
-            "open_issues": 59,
+            "last_commit": "2026-12-02T15:34:26Z",
+            "open_issues": 57,
             "owner": "koajs",
             "repo": "koa",
-            "stars": 35680,
+            "stars": 35683,
             "topics": [
               "koa"
             ]
@@ -61,11 +61,11 @@
             "id": 11551538,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:50:17Z",
-            "open_issues": 59,
+            "last_commit": "2026-12-02T15:34:26Z",
+            "open_issues": 57,
             "owner": "koajs",
             "repo": "koa",
-            "stars": 35680,
+            "stars": 35683,
             "topics": [
               "koa"
             ]
@@ -123,11 +123,11 @@
                 "id": 140669486,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T20:26:49Z",
-                "open_issues": 116,
+                "last_commit": "2026-12-02T09:45:27Z",
+                "open_issues": 117,
                 "owner": "midwayjs",
                 "repo": "midway",
-                "stars": 7756,
+                "stars": 7755,
                 "topics": [
                   "aliyun",
                   "aws",
@@ -229,8 +229,8 @@
                 "id": 117403675,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T10:05:30Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-02T07:21:37Z",
+                "open_issues": 8,
                 "owner": "cabloy",
                 "repo": "cabloy",
                 "stars": 987,
@@ -308,7 +308,7 @@
                 "open_issues": 17,
                 "owner": "javieraviles",
                 "repo": "node-typescript-koa-rest",
-                "stars": 1010,
+                "stars": 1009,
                 "topics": [
                   "class-validator",
                   "cors",
@@ -389,11 +389,11 @@
                 "id": 43441403,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T11:06:50Z",
-                "open_issues": 589,
+                "last_commit": "2026-12-02T17:34:42Z",
+                "open_issues": 570,
                 "owner": "strapi",
                 "repo": "strapi",
-                "stars": 73610,
+                "stars": 73642,
                 "topics": [
                   "api",
                   "cms",
@@ -502,8 +502,8 @@
                     "id": 19137443,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-10-05T17:02:38Z",
-                    "open_issues": 8,
+                    "last_commit": "2026-12-02T09:10:23Z",
+                    "open_issues": 1,
                     "owner": "koajs",
                     "repo": "is-json",
                     "stars": 20,
@@ -1312,7 +1312,7 @@
                     "id": 97046165,
                     "language": "JavaScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T22:43:32Z",
+                    "last_commit": "2026-12-02T11:53:23Z",
                     "open_issues": 32,
                     "owner": "uniibu",
                     "repo": "koa-nunjucks-async",
@@ -1472,7 +1472,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2025-04-28T23:46:11Z",
-                    "open_issues": 21,
+                    "open_issues": 22,
                     "owner": "koajs",
                     "repo": "send",
                     "stars": 434,
@@ -1733,7 +1733,7 @@
                     "open_issues": 0,
                     "owner": "koa-modules",
                     "repo": "serve-list",
-                    "stars": 7,
+                    "stars": 8,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:28:24.863Z"
@@ -3403,7 +3403,7 @@
                     "open_issues": 10,
                     "owner": "animir",
                     "repo": "node-rate-limiter-flexible",
-                    "stars": 3605,
+                    "stars": 3608,
                     "topics": [
                       "bruteforce",
                       "drizzle",
@@ -3526,7 +3526,7 @@
                     "open_issues": 36,
                     "owner": "Cody2333",
                     "repo": "koa-swagger-decorator",
-                    "stars": 352,
+                    "stars": 351,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:28:24.863Z"
@@ -4397,7 +4397,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:26:00.710Z",
+    "last_updated": "2026-12-02T17:58:32.296Z",
     "original_repository_info": {
       "archived": false,
       "description": "Koa 资源大全中文版。An awesome Koa packages and resources",
